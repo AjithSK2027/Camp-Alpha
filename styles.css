@@ -301,3 +301,19 @@ footer.master-footer-node { background: #131A16; padding: 12rem 0 4rem 0; color:
     #cookie-consent-banner { left: 20px; right: 20px; max-width: none; bottom: 90px; }
     .booking-cta-banner-block { padding: 5rem 1.5rem; }
 }
+
+
+/* Accommodation tariff table */
+.tariff-section { padding-top: 3rem; }
+.tariff-intro { margin: -2rem 0 2rem; color: var(--muted-gray); }
+.tariff-table-wrap { overflow-x: auto; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--warm-white); }
+.tariff-table { width: 100%; border-collapse: collapse; text-align: left; }
+.tariff-table caption { padding: 1rem; text-align: left; color: var(--muted-gray); font-size: 0.85rem; }
+.tariff-table th, .tariff-table td { padding: 1.2rem 1.5rem; border-bottom: 1px solid var(--border-color); }
+.tariff-table thead th { background: var(--forest-green); color: #FAF8F5; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.tariff-table tbody th { color: var(--forest-green); font-weight: 700; }
+.tariff-table tbody tr:last-child th, .tariff-table tbody tr:last-child td { border-bottom: 0; }
+.tariff-note { margin: 1.5rem 0; color: var(--muted-gray); font-size: 0.95rem; line-height: 1.6; }
+@media (max-width: 600px) {
+    .tariff-table th, .tariff-table td { padding: 1rem 0.85rem; }
+}
